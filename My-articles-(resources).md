@@ -14,3 +14,9 @@ This project draws upon my research over the last decade, many individual strand
 
 
 ### Tolkien
+
+1. ['On the shores of the shoreless sea'](http://www.tolkienlibrary.com/press/1182-on-the-shores-of-the-shoreless-sea-simon-cook.php)
+
+2. [*J.R.R. Tolkien's Lost English Mythology*(http://roundedglobe.com/book/54f6fe79648a590459746be1/J.R.R.%20Tolkien's%20Lost%20English%20Mythology): my Rounded Globe ebook, developed out of an article appearing in *Tolkien Studies* (volume 12), and setting out the argument that Tolkien's stories of Middle-earth reconstruct the stories of the ancient English prior to their settlement of the British Isles.
+
+3. ['Changing Faces of Britain's Natives'](http://englishhistoryauthors.blogspot.co.uk/2015/01/changing-faces-of-britains-natives.html): one of the more recent statements (2015) of the idea first set out in ['Concerning Hobbits'](http://www.tolkienlibrary.com/press/1100-concerning-hobbits-welsh-fairies-in-oxford.php) in 2013. While the idea has been refined and new evidence discovered, the basic idea remains, *viz*. Tolkien's hobbits are a representation of the pre-Celtic prehistoric population of Britain.
