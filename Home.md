@@ -1,1 +1,1 @@
-Welcome to the WarOfTheGhosts wiki!
+### Welcome to the War of the Ghosts wiki!
